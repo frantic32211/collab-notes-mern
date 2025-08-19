@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gray-100 text-gray-800;
+}
+
+nav {
+  @apply flex items-center justify-between p-4 bg-white shadow-md;
+}
+
+nav a {
+  @apply text-xl font-bold text-blue-600;
+}
+
+nav button {
+  @apply ml-2 px-3 py-1 bg-blue-500 text-white rounded hover:bg-blue-600 transition;
+}
+
+.container {
+  @apply max-w-4xl mx-auto p-6;
+}
